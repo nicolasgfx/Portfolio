@@ -9,7 +9,8 @@
  * License fields are deliberately explicit — this portfolio reproduces scenes
  * and models made by other artists, so accurate attribution is a requirement,
  * not decoration. A project with `kind: "tool"` is the project's own editor and
- * carries no third-party credit.
+ * carries no third-party credit. A project with `kind: "own"` is a scene I built
+ * myself: it lists each third-party model it places in `parts`, credited one by one.
  */
 
 const PROJECTS = [
@@ -112,6 +113,61 @@ const PROJECTS = [
       { file: "images/06_kroken/Camera_08_dispenser.png", caption: "Dispenser" },
       { file: "images/06_kroken/Camera_09_red_glasses.png", caption: "Red glasses" },
     ],
+  },
+  {
+    id: "redforestmoon",
+    title: "Red Forest Moon",
+    kind: "own",
+    blurb: "My own scene: Scots pines under the full Moon over the Chernobyl power plant.",
+    // Third-party models placed in the scene, each credited on its own.
+    parts: [
+      {
+        work: "Chernobyl Nuclear Power Plant Simplified",
+        author: "ml64",
+        source: "Sketchfab",
+        sourceUrl:
+          "https://sketchfab.com/3d-models/chernobyl-nuclear-power-plant-simplified-dc8d54211f3b464ead6f03d6ea3b1c13",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
+      {
+        work: "4 Dead Firs Trees pack (high-Poly)",
+        author: "Sereib",
+        source: "Sketchfab",
+        sourceUrl:
+          "https://sketchfab.com/3d-models/4-dead-firs-trees-pack-high-poly-e844586b21d04da9a7bfded2e1b55a10",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
+      {
+        work: "16 Dead Fir Trees Pack (high-Poly)",
+        author: "Sereib",
+        source: "Sketchfab",
+        sourceUrl:
+          "https://sketchfab.com/3d-models/16-dead-fir-trees-pack-high-poly-0cda6c4f86a04384845d4972327e14c7",
+        license: "CC BY 4.0",
+        licenseUrl: "https://creativecommons.org/licenses/by/4.0/",
+      },
+      {
+        work: "Pinus Sylvestris Pack 01",
+        author: "istwood15",
+        source: "CGTrader",
+        sourceUrl: "https://www.cgtrader.com/3d-models/plant/conifer/pinus-sylvestris-pack-01",
+        license: "CGTrader Royalty Free License",
+        licenseUrl: "https://www.cgtrader.com/pages/terms-and-conditions",
+      },
+      {
+        work: "Birch forest part 10",
+        author: "istwood15",
+        source: "CGTrader",
+        sourceUrl: "https://www.cgtrader.com/3d-models/plant/leaf/birch-forest-part-10",
+        license: "CGTrader Royalty Free License",
+        licenseUrl: "https://www.cgtrader.com/pages/terms-and-conditions",
+      },
+    ],
+    notes:
+      "Scene composed, lit and rendered by Nicolas Menzel; the models above are used unmodified. The CC BY 4.0 models are credited as the license requires; the CGTrader models were purchased under a license that permits rendered images and does not require attribution (credited voluntarily). The night sky is generated from public data: Moon from NASA's Scientific Visualization Studio CGI Moon Kit, Moon and planet positions from JPL Horizons, stars from the Yale Bright Star Catalog. The underlying 3D files are not redistributed.",
+    images: [{ file: "images/15_red_forest_moon/red_forest_moon.png" }],
   },
   {
     id: "bistro",
@@ -316,7 +372,7 @@ const GROUPS = {
 };
 
 const CREDITS_INTRO =
-  "All images here are renders I produced with my path tracer — except the left-hand images of The Old View comparison, which I rendered in Blender 5.1. The underlying 3D scenes and models were created by the artists credited below and used under the stated licenses; each render is a new image derived from those assets. Trademarks and characters are the property of their respective owners.";
+  "All images here are renders I produced with my path tracer — except the left-hand images of The Old View comparison, which I rendered in Blender 5.1. The underlying 3D scenes and models were created by the artists credited below and used under the stated licenses; each render is a new image derived from those assets. Red Forest Moon is a scene I built myself, using the third-party models credited under it. Trademarks and characters are the property of their respective owners.";
 
 /* A project whose renders have not been dropped in yet carries `draft: true` and
  * stays out of the page entirely — grid, sections and credits alike — so the
@@ -349,14 +405,31 @@ function imgTitle(project, img) {
   return img.caption ? `${project.title} — ${img.caption}` : project.title;
 }
 
+function link(href, text) {
+  return el("a", { href, target: "_blank", rel: "noopener", text });
+}
+
 function creditLine(p) {
   // "Title" by Author — Source (link) — License (link) — notes
   const frag = document.createDocumentFragment();
   frag.append(el("strong", { text: p.title }));
-  frag.append(document.createTextNode(` by ${p.author} — `));
-  frag.append(el("a", { href: p.sourceUrl, target: "_blank", rel: "noopener", text: p.source }));
-  frag.append(document.createTextNode(" — "));
-  frag.append(el("a", { href: p.licenseUrl, target: "_blank", rel: "noopener", text: p.license }));
+  if (p.parts) {
+    // An own scene: one "“Work” by Author — Source — License" per credited model.
+    frag.append(document.createTextNode(" — my own scene, with: "));
+    p.parts.forEach((part, i) => {
+      if (i) frag.append(document.createTextNode("; "));
+      frag.append(document.createTextNode(`“${part.work}” by ${part.author} — `));
+      frag.append(link(part.sourceUrl, part.source));
+      frag.append(document.createTextNode(" — "));
+      frag.append(link(part.licenseUrl, part.license));
+    });
+    frag.append(document.createTextNode("."));
+  } else {
+    frag.append(document.createTextNode(` by ${p.author} — `));
+    frag.append(link(p.sourceUrl, p.source));
+    frag.append(document.createTextNode(" — "));
+    frag.append(link(p.licenseUrl, p.license));
+  }
   if (p.notes) frag.append(el("span", { class: "credit-note", text: " " + p.notes }));
   return frag;
 }
@@ -364,6 +437,17 @@ function creditLine(p) {
 function creditLineShort(p) {
   // One line under a project heading: “Work” (source link) — Author · License (link) · tag
   const frag = document.createDocumentFragment();
+  if (p.parts) {
+    // An own scene: its blurb, then “Model” — Author · License for each credited model.
+    frag.append(document.createTextNode(`${p.blurb} Models: `));
+    p.parts.forEach((part, i) => {
+      if (i) frag.append(document.createTextNode("; "));
+      frag.append(link(part.sourceUrl, `“${part.work}”`));
+      frag.append(document.createTextNode(` — ${part.author} · `));
+      frag.append(link(part.licenseUrl, part.license));
+    });
+    return frag;
+  }
   frag.append(el("a", { href: p.sourceUrl, target: "_blank", rel: "noopener", text: `“${p.work || p.title}”` }));
   frag.append(document.createTextNode(` — ${p.author} · `));
   frag.append(el("a", { href: p.licenseUrl, target: "_blank", rel: "noopener", text: p.license }));
@@ -447,7 +531,7 @@ function buildSections() {
       return;
     }
 
-    const line = p.kind ? document.createTextNode(p.blurb) : creditLineShort(p);
+    const line = p.kind === "tool" ? document.createTextNode(p.blurb) : creditLineShort(p);
     const section = sectionHead(p.id, p.title, line);
 
     const images = el("div", {
@@ -468,7 +552,7 @@ function buildSections() {
 
 function buildCredits() {
   const list = document.getElementById("credits-list");
-  ACTIVE.filter((p) => !p.kind).forEach((p) => {
+  ACTIVE.filter((p) => p.kind !== "tool").forEach((p) => {
     list.append(el("li", { class: p.fanart ? "credit--fanart" : "" }, [creditLine(p)]));
   });
 }

@@ -1,0 +1,10 @@
+Red Forest Moon — scene composed, lit and rendered by Nicolas Menzel. Third-party models, used unmodified:
+
+This work is based on "Chernobyl Nuclear Power Plant Simplified" (https://sketchfab.com/3d-models/chernobyl-nuclear-power-plant-simplified-dc8d54211f3b464ead6f03d6ea3b1c13) by ml64 (https://sketchfab.com/ml64) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+This work is based on "4 Dead Firs Trees pack (high-Poly)" (https://sketchfab.com/3d-models/4-dead-firs-trees-pack-high-poly-e844586b21d04da9a7bfded2e1b55a10) by Sereib (https://sketchfab.com/Sereib) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+This work is based on "16 Dead Fir Trees Pack (high-Poly)" (https://sketchfab.com/3d-models/16-dead-fir-trees-pack-high-poly-0cda6c4f86a04384845d4972327e14c7) by Sereib (https://sketchfab.com/Sereib) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+
+"Pinus Sylvestris Pack 01" (https://www.cgtrader.com/3d-models/plant/conifer/pinus-sylvestris-pack-01) by istwood15 — CGTrader, purchased (Royalty Free License; credited voluntarily)
+"Birch forest part 10" (https://www.cgtrader.com/3d-models/plant/leaf/birch-forest-part-10) by istwood15 — CGTrader, purchased (Royalty Free License; credited voluntarily)
+
+Night sky generated from public data: NASA SVS CGI Moon Kit (https://svs.gsfc.nasa.gov/4720), JPL Horizons (https://ssd.jpl.nasa.gov/horizons/), Yale Bright Star Catalog.

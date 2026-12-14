@@ -2,7 +2,7 @@
 
 Renders from my spectral GPU path tracer. **[Open the gallery →](https://nicolasgfx.github.io/Portfolio/)** · click any image for full resolution.
 
-[Editor](#editor) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Knitted Bears](#knitted-bears) · [Kroken](#kroken) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
+[Editor](#editor) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Knitted Bears](#knitted-bears) · [Kroken](#kroken) · [Red Forest Moon](#red-forest-moon) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
 
 ---
 
@@ -60,6 +60,12 @@ My editor and spectral GPU path tracer. Every render here uses it, except the la
 <a href="images/06_kroken/Camera_07_Moka_Detail_001.png"><img src="images/06_kroken/thumbs/Camera_07_Moka_Detail_001.jpg" height="160" alt="Kroken"></a>
 <a href="images/06_kroken/Camera_08_dispenser.png"><img src="images/06_kroken/thumbs/Camera_08_dispenser.jpg" height="160" alt="Kroken"></a>
 <a href="images/06_kroken/Camera_09_red_glasses.png"><img src="images/06_kroken/thumbs/Camera_09_red_glasses.jpg" height="160" alt="Kroken"></a>
+
+## Red Forest Moon
+
+My own scene: Scots pines under the full Moon over the Chernobyl power plant. Models: [*Chernobyl Nuclear Power Plant Simplified*](https://sketchfab.com/3d-models/chernobyl-nuclear-power-plant-simplified-dc8d54211f3b464ead6f03d6ea3b1c13) — ml64 · [*4 Dead Firs Trees pack (high-Poly)*](https://sketchfab.com/3d-models/4-dead-firs-trees-pack-high-poly-e844586b21d04da9a7bfded2e1b55a10) and [*16 Dead Fir Trees Pack (high-Poly)*](https://sketchfab.com/3d-models/16-dead-fir-trees-pack-high-poly-0cda6c4f86a04384845d4972327e14c7) — Sereib · all [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · [*Pinus Sylvestris Pack 01*](https://www.cgtrader.com/3d-models/plant/conifer/pinus-sylvestris-pack-01) and [*Birch forest part 10*](https://www.cgtrader.com/3d-models/plant/leaf/birch-forest-part-10) — istwood15 · [CGTrader Royalty Free License](https://www.cgtrader.com/pages/terms-and-conditions) · [note](#red-forest-moon--own-scene)
+
+<a href="images/15_red_forest_moon/red_forest_moon.png"><img src="images/15_red_forest_moon/thumbs/red_forest_moon.jpg" height="160" alt="Red Forest Moon"></a>
 
 ## Bistro
 
@@ -150,6 +156,8 @@ left-hand images of [The Old View](#the-old-view) comparison, which I
 rendered in Blender 5.1. The underlying
 3D scenes and models were created by the artists credited below and used under
 the stated licenses; **each render is a new image derived from those assets.**
+[Red Forest Moon](#red-forest-moon) is a scene I built myself, using the
+third-party models credited under it.
 Trademarks and characters are the property of their respective owners.
 
 | Render | Scene / model — author | Source | License |
@@ -169,6 +177,11 @@ Trademarks and characters are the property of their respective owners.
 | Kroken | Angelo Ferretti / Lucy Dreams | [lucydreams.it](https://www.lucydreams.it/kroken/) · [pbrt-v4-scenes](https://github.com/mmp/pbrt-v4-scenes) | [CC BY-ND 4.0](https://creativecommons.org/licenses/by-nd/4.0/) |
 | Watercolor *(environment map replaced)* | *Watercolor room interior scene* — Angelo Ferretti / Lucy Dreams | [Lucy Dreams shop](https://gum.co/urfLv) · [pbrt-v4-scenes](https://github.com/mmp/pbrt-v4-scenes/tree/master/watercolor) | [Lucy Dreams EULA](https://www.lucydreams.it/shop/eula-license/) (purchased 2026-10-12; no attribution required, credited voluntarily) |
 | Knitted Bears *(modified)* | *Teddy bears* — hectopod | [Sketchfab](https://sketchfab.com/3d-models/teddy-bears-e84b12b4ac20402aaf4d40f2219cd0e2) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (background scene: Watercolor, see above) |
+| Red Forest Moon *(my own scene)* | *Chernobyl Nuclear Power Plant Simplified* — ml64 | [Sketchfab](https://sketchfab.com/3d-models/chernobyl-nuclear-power-plant-simplified-dc8d54211f3b464ead6f03d6ea3b1c13) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Red Forest Moon | *4 Dead Firs Trees pack (high-Poly)* — Sereib | [Sketchfab](https://sketchfab.com/3d-models/4-dead-firs-trees-pack-high-poly-e844586b21d04da9a7bfded2e1b55a10) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Red Forest Moon | *16 Dead Fir Trees Pack (high-Poly)* — Sereib | [Sketchfab](https://sketchfab.com/3d-models/16-dead-fir-trees-pack-high-poly-0cda6c4f86a04384845d4972327e14c7) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Red Forest Moon | *Pinus Sylvestris Pack 01* — istwood15 | [CGTrader](https://www.cgtrader.com/3d-models/plant/conifer/pinus-sylvestris-pack-01) | [CGTrader Royalty Free License](https://www.cgtrader.com/pages/terms-and-conditions) (purchased; no attribution required, credited voluntarily) |
+| Red Forest Moon | *Birch forest part 10* — istwood15 | [CGTrader](https://www.cgtrader.com/3d-models/plant/leaf/birch-forest-part-10) | [CGTrader Royalty Free License](https://www.cgtrader.com/pages/terms-and-conditions) (purchased; no attribution required, credited voluntarily) |
 | The Old View | *Mall From The Oldest View – Project Files and Assets* — Šime Bugarija | [CGTrader](https://www.cgtrader.com/3d-models/interior/other/mall-from-the-oldest-view-project-files-and-assets) | [CGTrader Royalty Free License](https://www.cgtrader.com/pages/terms-and-conditions) (purchased for US$9; no attribution required, credited voluntarily) |
 
 ### Fan-art notice (Hornet)
@@ -273,6 +286,21 @@ Blender Foundation. The mall is a replica of Valley View Mall (Dallas),
 popularized by Kane Pixels' series *The Oldest View*; this repository is not
 affiliated with Kane Pixels.
 
+### Red Forest Moon — own scene
+
+*Red Forest Moon* is a scene I composed, lit and rendered myself. It places
+third-party models, used unmodified: the Chernobyl power plant by **ml64** and
+the dead firs by **Sereib**, licensed
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and credited above as
+that license requires, and the Scots pines and birches by **istwood15**
+(Vitaly Ilin), purchased on CGTrader under a license that permits rendered
+images and does not require attribution (credited voluntarily). The night sky
+is generated from public data: the Moon from NASA's Scientific Visualization
+Studio [CGI Moon Kit](https://svs.gsfc.nasa.gov/4720), Moon and planet positions
+from [JPL Horizons](https://ssd.jpl.nasa.gov/horizons/), and stars from the
+Yale Bright Star Catalog. The underlying 3D files are **not** redistributed in
+this repository.
+
 ### Rights holders
 
 Attribution and licenses above are provided in good faith. If you are a rights
@@ -282,7 +310,8 @@ holder and have a concern about any asset used here, contact
 ---
 
 > **Note:** The Old View entry assumes the CGTrader Royalty Free License; confirm
-> the license named on your CGTrader order and update it if it differs.
+> the license named on your CGTrader order and update it if it differs. The same
+> applies to the two istwood15 packs in Red Forest Moon.
 >
 > **Note:** The Staircase entry lists CC BY; confirm the exact CC-BY version
 > shown on the [Blend Swap page](https://blendswap.com/blend/14449) and update
