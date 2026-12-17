@@ -2,7 +2,7 @@
 
 Renders from my spectral GPU path tracer. **[Open the gallery →](https://nicolasgfx.github.io/Portfolio/)** · click any image for full resolution.
 
-[Editor](#editor) · [Teddy Fur](#teddy-fur) · [Knitting](#knitting) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Kroken](#kroken) · [Red Forest Moon](#red-forest-moon) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
+[Editor](#editor) · [Teddy Fur](#teddy-fur) · [Knitting](#knitting) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Kroken](#kroken) · [OpenPBR Shader Playground](#openpbr-shader-playground) · [Red Forest Moon](#red-forest-moon) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
 
 ---
 
@@ -87,6 +87,24 @@ My own scene · needle texture [*Wood005*](https://ambientcg.com/view?id=Wood005
 <a href="images/06_kroken/Camera_07_Moka_Detail_001.png"><img src="images/06_kroken/thumbs/Camera_07_Moka_Detail_001.jpg" height="160" alt="Kroken"></a>
 <a href="images/06_kroken/Camera_08_dispenser.png"><img src="images/06_kroken/thumbs/Camera_08_dispenser.jpg" height="160" alt="Kroken"></a>
 <a href="images/06_kroken/Camera_09_red_glasses.png"><img src="images/06_kroken/thumbs/Camera_09_red_glasses.jpg" height="160" alt="Kroken"></a>
+
+## OpenPBR Shader Playground
+
+[*OpenPBR Shader Playground*](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground) — OpenPBR Shader Playground Copyright 2024 Adobe. All rights reserved. · [ASWF Digital Assets License v1.1](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/blob/main/LICENSE.md) · [note](#openpbr-shader-playground--aswf-digital-assets-license)
+
+### Comparison
+
+Top: the asset’s reference render. Bottom: my path tracer.
+
+<a href="images/17_OpenPBRPlayground/collage_reference_vs_mine.png"><img src="images/17_OpenPBRPlayground/thumbs/collage_reference_vs_mine.jpg" height="160" alt="OpenPBR Shader Playground — reference render vs my path tracer"></a>
+
+### Renders and my editor
+
+Rendered with my path tracer; last image: the scene in my editor.
+
+<a href="images/17_OpenPBRPlayground/renderCam_main_001.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_main_001.jpg" height="160" alt="OpenPBR Shader Playground"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_mainCU.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_mainCU.jpg" height="160" alt="OpenPBR Shader Playground — close-up"></a>
+<a href="images/17_OpenPBRPlayground/editor.png"><img src="images/17_OpenPBRPlayground/thumbs/editor.jpg" height="160" alt="OpenPBR Shader Playground — editor"></a>
 
 ## Red Forest Moon
 
@@ -180,7 +198,9 @@ My own scene: Scots pines under the full Moon over the Chernobyl power plant. Mo
 
 All images here are renders I produced with my own path tracer — except the
 left-hand images of [The Old View](#the-old-view) comparison, which I
-rendered in Blender 5.1. The underlying
+rendered in Blender 5.1, and the upper image of the
+[OpenPBR Shader Playground](#openpbr-shader-playground) comparison, which is
+the asset's own reference render. The underlying
 3D scenes and models were created by the artists credited below and used under
 the stated licenses; **each render is a new image derived from those assets.**
 [Red Forest Moon](#red-forest-moon) and the [Knitting](#knitting) swatches
@@ -194,6 +214,7 @@ Trademarks and characters are the property of their respective owners.
 | Zero-Day | *Zero-Day* — Mike Winkelmann (Beeple) | [beeple-crap.com/resources](https://www.beeple-crap.com/resources) | Free for any use, no attribution required (credited voluntarily) |
 | Transparent Machines | Models from *Transparent Machines* — Mike Winkelmann (Beeple) | [beeple-crap.com/films](https://www.beeple-crap.com/films) · [pbrt-v4-scenes](https://github.com/mmp/pbrt-v4-scenes) | [Free for any use](https://www.beeple-crap.com/resources), no attribution required (credited voluntarily) |
 | MaterialX Lion | *MaterialX Teapot and Lion* — NVIDIA Corporation | [ASWF blog](https://www.aswf.io/blog/materialxteapotlion/) · [DPEL](https://dpel.aswf.io/materialx-teapot-lion/) | [ASWF Digital Assets License v1.1](https://dpel.aswf.io/materialx-teapot-lion/materialx-teapot-lion-license) (non-commercial permitted uses; copyright notice required) |
+| OpenPBR Shader Playground | *OpenPBR Shader Playground* — Adobe | [DPEL / GitHub](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground) | [ASWF Digital Assets License v1.1](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/blob/main/LICENSE.md) (non-commercial permitted uses; copyright notice required) |
 | Hornet | *Silksong \|\| Hornet Fanart* — dark_igorek | [Sketchfab](https://sketchfab.com/3d-models/silksong-hornet-fanart-57d431b977c841ef8c117af82f109890) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Gelatinous Cube | *Gelatinous Cube* — glenatron | [Sketchfab](https://sketchfab.com/3d-models/gelatinous-cube-e08385238f4d4b59b012233a9fbdca21) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (attribution required; non-commercial use only) |
 | 4060.b Spaceship | *4060.b Spaceship* — thecali | [Blend Swap #13489](https://blendswap.com/blend/13489) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain; credited voluntarily) |
@@ -314,6 +335,24 @@ renders are — and requires publications showing derived images to carry that
 copyright notice. The underlying asset files are **not** redistributed here, and
 nothing in this repository implies endorsement by, sponsorship by, or
 affiliation with NVIDIA.
+
+### OpenPBR Shader Playground — ASWF Digital Assets License
+
+The *OpenPBR Shader Playground* renders show an asset from the Academy Software
+Foundation's Digital Production Example Library, published in the
+[OpenPBR Shader Playground repository](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground). Required notice:
+
+> OpenPBR Shader Playground Copyright 2024 Adobe. All rights reserved.
+
+The [ASWF Digital Assets License v1.1](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/blob/main/LICENSE.md) permits use for education,
+training, research, software and hardware development, benchmarking and
+product demonstrations — which is what these renders are — and requires
+publications showing derived images to carry that copyright notice. The upper
+image of the comparison is the asset's own reference render, shown for
+comparison; the other images are my renders and a screenshot of my editor. The
+underlying asset files are **not** redistributed here, and nothing in this
+repository implies endorsement by, sponsorship by, or affiliation with the
+copyright holder.
 
 ### The Old View — Blender comparison
 

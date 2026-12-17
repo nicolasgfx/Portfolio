@@ -177,6 +177,31 @@ const PROJECTS = [
     ],
   },
   {
+    id: "openpbr",
+    title: "OpenPBR Shader Playground",
+    work: "OpenPBR Shader Playground",
+    tag: "OpenPBR Shader Playground Copyright 2024 Adobe. All rights reserved.",
+    author: "Adobe",
+    source: "DPEL / GitHub",
+    sourceUrl: "https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground",
+    license: "ASWF Digital Assets License v1.1",
+    licenseUrl:
+      "https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/blob/main/LICENSE.md",
+    notes:
+      'Asset "OpenPBR Shader Playground", from the Digital Production Example Library (DPEL), an Academy Software Foundation project. OpenPBR Shader Playground Copyright 2024 Adobe. All rights reserved. The license permits use for education, research, software development, benchmarking and product demonstrations — which is what these renders are; it does not imply any endorsement by, sponsorship by or affiliation with the copyright holder. The upper image of the comparison is the asset\'s reference render, not mine; the other images are my renders and my editor.',
+    // Shown as subsections, each with its own heading and line (`lead`).
+    subs: [
+      { key: "comparison", title: "Comparison", lead: "Top: the asset’s reference render. Bottom: my path tracer." },
+      { key: "renders", title: "Renders and my editor", lead: "Rendered with my path tracer; last image: the scene in my editor." },
+    ],
+    images: [
+      { file: "images/17_OpenPBRPlayground/collage_reference_vs_mine.png", sub: "comparison", caption: "Reference vs my path tracer" },
+      { file: "images/17_OpenPBRPlayground/renderCam_main_001.png", sub: "renders", caption: "Main" },
+      { file: "images/17_OpenPBRPlayground/renderCam_mainCU.png", sub: "renders", caption: "Close-up" },
+      { file: "images/17_OpenPBRPlayground/editor.png", sub: "renders", caption: "Editor" },
+    ],
+  },
+  {
     id: "redforestmoon",
     title: "Red Forest Moon",
     kind: "own",
@@ -434,7 +459,7 @@ const GROUPS = {
 };
 
 const CREDITS_INTRO =
-  "All images here are renders I produced with my path tracer — except the left-hand images of The Old View comparison, which I rendered in Blender 5.1. The underlying 3D scenes and models were created by the artists credited below and used under the stated licenses; each render is a new image derived from those assets. Red Forest Moon and the Wool Shader swatches are scenes I built myself; the third-party models in them are credited under each. Trademarks and characters are the property of their respective owners.";
+  "All images here are renders I produced with my path tracer — except the left-hand images of The Old View comparison, which I rendered in Blender 5.1, and the upper image of the OpenPBR Shader Playground comparison, which is the asset's own reference render. The underlying 3D scenes and models were created by the artists credited below and used under the stated licenses; each render is a new image derived from those assets. Red Forest Moon and the Wool Shader swatches are scenes I built myself; the third-party models in them are credited under each. Trademarks and characters are the property of their respective owners.";
 
 /* A project whose renders have not been dropped in yet carries `draft: true` and
  * stays out of the page entirely — grid, sections and credits alike — so the
@@ -509,16 +534,17 @@ function partsLine(frag, parts) {
 /* The credit line under a subsection heading: its lead text, then its parts. */
 function subCredit(p, sub) {
   const frag = document.createDocumentFragment();
-  if (sub.lead) frag.append(document.createTextNode(sub.lead + " "));
-  partsLine(frag, sub.parts.map((i) => p.parts[i]));
+  if (sub.lead) frag.append(document.createTextNode(sub.parts ? sub.lead + " " : sub.lead));
+  if (sub.parts) partsLine(frag, sub.parts.map((i) => p.parts[i]));
   return frag;
 }
 
 function creditLineShort(p) {
   // One line under a project heading: “Work” (source link) — Author · License (link) · tag
   const frag = document.createDocumentFragment();
-  // With subsections, each one carries its own credit (see subCredit).
-  if (p.subs) {
+  // With subsections over several credited parts, each one carries its own
+  // credit (see subCredit); a single work keeps its credit line here.
+  if (p.subs && p.parts) {
     frag.append(document.createTextNode(p.blurb));
     return frag;
   }
@@ -702,7 +728,7 @@ function renderLightbox() {
     scene.textContent = project.blurb;
   } else {
     const sub = project.subs && project.subs.find((s) => s.key === img.sub);
-    scene.append(sub ? subCredit(project, sub) : creditLineShort(project));
+    scene.append(sub && sub.parts ? subCredit(project, sub) : creditLineShort(project));
     const link = el("a", { href: "#credits", text: "Full credit & license ↓" });
     link.addEventListener("click", () => {
       // Close first so the page can scroll to the credits instead of restoring
