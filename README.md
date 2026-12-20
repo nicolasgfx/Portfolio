@@ -54,6 +54,7 @@ My own scene · needle texture [*Wood005*](https://ambientcg.com/view?id=Wood005
 [*3December Day 20: Famous - Kirby*](https://sketchfab.com/3d-models/3december-day-20-famous-kirby-2a46b379f4e2404ca579f8efc764f1d1) — Platrium · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · fur added · [unofficial fan art](#fan-art-notice-kirby)
 
 <a href="images/18_Kirby/Hero_HQ.png"><img src="images/18_Kirby/thumbs/Hero_HQ.jpg" height="160" alt="Kirby — fan art, hero"></a>
+<a href="images/18_Kirby/Hero_HQ_pinchedtufts.png"><img src="images/18_Kirby/thumbs/Hero_HQ_pinchedtufts.jpg" height="160" alt="Kirby — fan art, pinched tufts"></a>
 <a href="images/18_Kirby/explosion_render.png"><img src="images/18_Kirby/thumbs/explosion_render.jpg" height="160" alt="Kirby — fan art, fur burst"></a>
 
 ## Poolhouse

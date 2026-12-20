@@ -121,6 +121,7 @@ const PROJECTS = [
       'Unofficial fan art. Model "3December Day 20: Famous - Kirby" by Platrium, modified by Nicolas Menzel (fur coat generated and materials added); CC BY 4.0 permits modification with attribution and an indication of changes. Kirby is a trademark / © Nintendo / HAL Laboratory, Inc. — see disclaimer below.',
     images: [
       { file: "images/18_Kirby/Hero_HQ.png", caption: "Hero" },
+      { file: "images/18_Kirby/Hero_HQ_pinchedtufts.png", caption: "Hero — pinched tufts" },
       { file: "images/18_Kirby/explosion_render.png", caption: "Fur burst" },
     ],
   },
