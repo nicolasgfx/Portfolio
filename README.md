@@ -2,7 +2,7 @@
 
 Renders from my spectral GPU path tracer. **[Open the gallery →](https://nicolasgfx.github.io/Portfolio/)** · click any image for full resolution.
 
-[Editor](#editor) · [Teddy Fur](#teddy-fur) · [Knitting](#knitting) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Kroken](#kroken) · [OpenPBR Shader Playground](#openpbr-shader-playground) · [Red Forest Moon](#red-forest-moon) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
+[Editor](#editor) · [Teddy Fur](#teddy-fur) · [Knitting](#knitting) · [Kirby](#kirby) · [Poolhouse](#poolhouse) · [Watercolor](#watercolor) · [Kroken](#kroken) · [OpenPBR Shader Playground](#openpbr-shader-playground) · [Red Forest Moon](#red-forest-moon) · [Bistro](#bistro) · [Zero-Day](#zero-day) · [Bathroom](#bathroom) · [Monster Under the Bed](#monster-under-the-bed) · [Classroom](#classroom) · [Transparent Machines](#transparent-machines) · [MaterialX Lion](#materialx-lion) · [The Old View](#the-old-view) · [Studies](#studies) · [Credits & licenses](#credits--licenses)
 
 ---
 
@@ -48,6 +48,13 @@ My own scene · needle texture [*Wood005*](https://ambientcg.com/view?id=Wood005
 
 <a href="images/02_knitting/yellow-sweater.png"><img src="images/02_knitting/thumbs/yellow-sweater.jpg" height="160" alt="Knitting — sweater"></a>
 <a href="images/02_knitting/yellow-sweater-shoulder.png"><img src="images/02_knitting/thumbs/yellow-sweater-shoulder.jpg" height="160" alt="Knitting — sweater shoulder"></a>
+
+## Kirby
+
+[*3December Day 20: Famous - Kirby*](https://sketchfab.com/3d-models/3december-day-20-famous-kirby-2a46b379f4e2404ca579f8efc764f1d1) — Platrium · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · fur added · [unofficial fan art](#fan-art-notice-kirby)
+
+<a href="images/18_Kirby/Hero_HQ.png"><img src="images/18_Kirby/thumbs/Hero_HQ.jpg" height="160" alt="Kirby — fan art, hero"></a>
+<a href="images/18_Kirby/explosion_render.png"><img src="images/18_Kirby/thumbs/explosion_render.jpg" height="160" alt="Kirby — fan art, fur burst"></a>
 
 ## Poolhouse
 
@@ -102,8 +109,14 @@ Top: the asset’s reference render. Bottom: my path tracer.
 
 Rendered with my path tracer; last image: the scene in my editor.
 
-<a href="images/17_OpenPBRPlayground/renderCam_main_001.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_main_001.jpg" height="160" alt="OpenPBR Shader Playground"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_main.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_main.jpg" height="160" alt="OpenPBR Shader Playground"></a>
 <a href="images/17_OpenPBRPlayground/renderCam_mainCU.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_mainCU.jpg" height="160" alt="OpenPBR Shader Playground — close-up"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_meetMATandTube.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_meetMATandTube.jpg" height="160" alt="OpenPBR Shader Playground — MAT and paint tube"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_matAndJar.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_matAndJar.jpg" height="160" alt="OpenPBR Shader Playground — MAT and jar"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_paintBrushes.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_paintBrushes.jpg" height="160" alt="OpenPBR Shader Playground — paintbrushes"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_planeFrnt.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_planeFrnt.jpg" height="160" alt="OpenPBR Shader Playground — bottle plane, front"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_planeTOP.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_planeTOP.jpg" height="160" alt="OpenPBR Shader Playground — bottle plane, top"></a>
+<a href="images/17_OpenPBRPlayground/renderCam_CU_scissors.png"><img src="images/17_OpenPBRPlayground/thumbs/renderCam_CU_scissors.jpg" height="160" alt="OpenPBR Shader Playground — scissors"></a>
 <a href="images/17_OpenPBRPlayground/editor.png"><img src="images/17_OpenPBRPlayground/thumbs/editor.jpg" height="160" alt="OpenPBR Shader Playground — editor"></a>
 
 ## Red Forest Moon
@@ -216,6 +229,7 @@ Trademarks and characters are the property of their respective owners.
 | MaterialX Lion | *MaterialX Teapot and Lion* — NVIDIA Corporation | [ASWF blog](https://www.aswf.io/blog/materialxteapotlion/) · [DPEL](https://dpel.aswf.io/materialx-teapot-lion/) | [ASWF Digital Assets License v1.1](https://dpel.aswf.io/materialx-teapot-lion/materialx-teapot-lion-license) (non-commercial permitted uses; copyright notice required) |
 | OpenPBR Shader Playground | *OpenPBR Shader Playground* — Adobe | [DPEL / GitHub](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground) | [ASWF Digital Assets License v1.1](https://github.com/DigitalProductionExampleLibrary/OpenPBRShaderPlayground/blob/main/LICENSE.md) (non-commercial permitted uses; copyright notice required) |
 | Hornet | *Silksong \|\| Hornet Fanart* — dark_igorek | [Sketchfab](https://sketchfab.com/3d-models/silksong-hornet-fanart-57d431b977c841ef8c117af82f109890) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| Kirby *(modified)* | *3December Day 20: Famous - Kirby* — Platrium | [Sketchfab](https://sketchfab.com/3d-models/3december-day-20-famous-kirby-2a46b379f4e2404ca579f8efc764f1d1) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
 | Gelatinous Cube | *Gelatinous Cube* — glenatron | [Sketchfab](https://sketchfab.com/3d-models/gelatinous-cube-e08385238f4d4b59b012233a9fbdca21) | [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) (attribution required; non-commercial use only) |
 | 4060.b Spaceship | *4060.b Spaceship* — thecali | [Blend Swap #13489](https://blendswap.com/blend/13489) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain; credited voluntarily) |
 | Classroom | *Class room* — Christophe Seux | [Blender Demo Files](https://www.blender.org/download/demo-files/) | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) (public domain; credited voluntarily) |
@@ -242,6 +256,16 @@ Knight: Silksong* are trademarks and/or copyright of **Team Cherry**. This
 non-commercial render is not affiliated with, authorized, sponsored, or endorsed
 by Team Cherry. The underlying 3D model, *Silksong \|\| Hornet Fanart* by
 dark_igorek, is used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+### Fan-art notice (Kirby)
+
+The Kirby renders are **unofficial fan art**. The character Kirby is a
+trademark and/or copyright of **Nintendo / HAL Laboratory, Inc.** These
+non-commercial renders are not affiliated with, authorized, sponsored, or
+endorsed by Nintendo or HAL Laboratory. The underlying 3D model,
+*3December Day 20: Famous - Kirby* by Platrium, is used under
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); I modified it by
+generating a fur coat and adding materials.
 
 ### Fan-art notice (Gelatinous Cube)
 
