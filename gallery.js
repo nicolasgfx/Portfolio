@@ -123,6 +123,8 @@ const PROJECTS = [
       { file: "images/18_Kirby/Hero_HQ.png", caption: "Hero" },
       { file: "images/18_Kirby/Hero_HQ_pinchedtufts.png", caption: "Hero — pinched tufts" },
       { file: "images/18_Kirby/explosion_render.png", caption: "Fur burst" },
+      { file: "images/18_Kirby/xmas_kirby_fur.png", caption: "Christmas ornament" },
+      { file: "images/18_Kirby/xmas_kirby_editor.png", caption: "Christmas scene in my editor" },
     ],
   },
   {
