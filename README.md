@@ -57,7 +57,6 @@ My own scene · needle texture [*Wood005*](https://ambientcg.com/view?id=Wood005
 <a href="images/18_Kirby/Hero_HQ_pinchedtufts.png"><img src="images/18_Kirby/thumbs/Hero_HQ_pinchedtufts.jpg" height="160" alt="Kirby — fan art, pinched tufts"></a>
 <a href="images/18_Kirby/explosion_render.png"><img src="images/18_Kirby/thumbs/explosion_render.jpg" height="160" alt="Kirby — fan art, fur burst"></a>
 <a href="images/18_Kirby/xmas_kirby_fur.png"><img src="images/18_Kirby/thumbs/xmas_kirby_fur.jpg" height="160" alt="Kirby — fan art, Christmas ornament"></a>
-<a href="images/18_Kirby/xmas_kirby_editor.png"><img src="images/18_Kirby/thumbs/xmas_kirby_editor.jpg" height="160" alt="Kirby — fan art, Christmas scene in my editor"></a>
 
 ## Poolhouse
 
